@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="stem-clip"><rect width="298" height="512"/></clipPath>
+  </defs>
+  <path fill="#141518" d="M256 0C60 0 0 60 0 256S60 512 256 512 512 452 512 256 452 0 256 0Z"/>
+  <g transform="translate(-3 0)" fill="#F3F1EA">
+    <circle cx="246" cy="312" r="116" clip-path="url(#stem-clip)"/>
+    <rect x="316" y="84" width="72" height="344" rx="36"/>
+  </g>
+</svg>

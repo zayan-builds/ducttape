@@ -1,0 +1,19 @@
+{
+  "active_backend": "cohere-nano-onnx",
+  "backends": {
+    "cohere-nano-onnx": {
+      "module": "backends.cohere_nano",
+      "class": "CohereNanoCpuEngine",
+      "display_name": "Cohere Transcribe 2.0 Nano",
+      "repo": "AugmentedHearing/cohere-transcribe-2.0-nano-onnx",
+      "model_dir_name": "cohere-transcribe-2.0-nano-onnx",
+      "required_files": [
+        "preprocessor.onnx",
+        "encoder.int8.onnx",
+        "decoder.int8.onnx",
+        "vocab.txt"
+      ],
+      "notes": "Default 450M INT8 ONNX model, 14 languages, Apache 2.0."
+    }
+  }
+}

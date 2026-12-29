@@ -1,0 +1,12 @@
+[project]
+name = "ducttape-engine"
+version = "0.1.0"
+description = "Local CPU speech transcription worker powered by Cohere Transcribe 2.0 Nano ONNX"
+requires-python = ">=3.10"
+dependencies = [
+    "huggingface-hub>=0.27.0",
+    "numpy>=1.26.0",
+    "onnxruntime-directml>=1.20.0; sys_platform == 'win32'",
+    "onnxruntime>=1.20.0; sys_platform != 'win32'",
+    "soundfile>=0.12.1",
+]
